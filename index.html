@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Strategy Shirt</title>
+  <link rel="stylesheet" href="sytle.css" />
+</head>
+<body>
+ 
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">👕 Strategy Shirt</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#why">Why Choose Us</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  
+  <header id="home" class="fade-in">
+    <video autoplay muted playsinline id="bgVideo">
+      
+      <source src="dan4.mp4" type="video/mp4">
+    </video>
+    <div class="overlay"></div>
+    <div class="header-content">
+      <img src="dan5.jpeg" alt="Animated Shirt" class="cap-animate">
+      <h1 class="glow-text">Strategy Shirt</h1>
+      <h2 class="slide-down">Wear Confidence. Live with Strategy.</h2>
+    </div>
+  </header>
+
+  <section id="about" class="fade-in-up">
+    <h2>About Us</h2>
+    <p>
+      Strategy Shirt redefines streetwear — merging smart design, comfort, and creativity.  
+      We craft high-quality shirts that empower your everyday hustle with confidence.
+    </p>
+  </section>
+
+  <section class="products fade-in-up">
+    <h2>Our Collection</h2>
+    <div class="product-grid">
+      <div class="product glow-animate zoom-in">
+        <img src="dan1.jpeg" alt="Shirt">
+        <h3>Signature Tee</h3>
+        <p>Soft, bold, and made to dominate every street. The definition of style meets power.</p>
+        <button class="shop-btn">Shop Now</button>
+      </div>
+      <div class="product glow-animate zoom-in">
+        <img src="dan2.jpeg" alt="Graphic Shirt">
+        <h3>Graphic Series</h3>
+        <p>Express yourself through art and motion. A statement in every stitch.</p>
+        <button class="shop-btn">Shop Now</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="why" class="fade-in-up">
+    <h2>Why Choose Us?</h2>
+    <p>
+      Premium fabric. Unique designs. Timeless comfort.  
+      Every Strategy Shirt tells a story — of passion, performance, and pride.
+    </p>
+    <div class="testimonials">
+      <blockquote>“Absolutely love the quality and fit — streetwear perfection!” – Ryan D.</blockquote>
+      <blockquote>“The designs are fire 🔥 I wear them everywhere!” – Jane M.</blockquote>
+    </div>
+  </section>
+
+  <section id="contact" class="fade-in-up">
+    <h2>Contact Us</h2>
+    <p><strong>Address:</strong> Vista Berde</p>
+    <p><strong>Phone:</strong> +63 987 654 3210</p>
+    <p><strong>Email:</strong> strategyshirtph@gmail.com</p>
+    <p><strong>Follow us:</strong> 
+      <a href="#">Facebook</a> | 
+      <a href="#">Instagram</a> | 
+      <a href="#">TikTok</a>
+    </p>
+  </section>
+
+  <footer class="fade-in">
+    <p>&copy; 2025 Strategy Shirt. All Rights Reserved.</p>
+  </footer>
+
+  <button id="backToTop" title="Go to top">↑</button>
+
+  <script>
+    const navbar = document.getElementById('navbar');
+    const backToTop = document.getElementById('backToTop');
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 80) navbar.classList.add('scrolled');
+      else navbar.classList.remove('scrolled');
+
+      backToTop.style.display =
+        window.scrollY > 300 ? 'block' : 'none';
+    });
+
+    backToTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>
